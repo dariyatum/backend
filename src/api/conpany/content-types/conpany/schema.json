@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "conpanies",
+  "info": {
+    "singularName": "conpany",
+    "pluralName": "conpanies",
+    "displayName": "conpany"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Conpany_Name": {
+      "type": "string"
+    },
+    "location": {
+      "type": "enumeration",
+      "enum": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "website": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  }
+}

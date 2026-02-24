@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "interviews",
+  "info": {
+    "singularName": "interview",
+    "pluralName": "interviews",
+    "displayName": "Interview"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "scheduledat": {
+      "type": "string"
+    },
+    "meetinglink": {
+      "type": "string"
+    },
+    "durationminutes": {
+      "type": "date"
+    },
+    "feedback": {
+      "type": "enumeration",
+      "enum": [
+        "a",
+        "b",
+        "c"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "resumes",
+  "info": {
+    "singularName": "resume",
+    "pluralName": "resumes",
+    "displayName": "Resume"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "fileurl": {
+      "type": "string"
+    },
+    "Uploadedat": {
+      "type": "date"
+    },
+    "experienceyears": {
+      "type": "string"
+    },
+    "candidate": {
+      "type": "enumeration",
+      "enum": [
+        "a",
+        "b",
+        "c"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applictions",
+  "info": {
+    "singularName": "appliction",
+    "pluralName": "applictions",
+    "displayName": "Appliction"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Updatedat": {
+      "type": "date"
+    },
+    "appliedAT": {
+      "type": "enumeration",
+      "enum": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "coverletter": {
+      "type": "string"
+    }
+  }
+}

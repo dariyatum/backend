@@ -6,7 +6,25 @@ Strapi comes with a full featured [Command Line Interface](https://docs.strapi.i
 
 Start your Strapi application with autoReload enabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-develop)
 
+# PeopleCore Solutions - Backend
+
+## Tech Stack
+- Backend: Strapi
+- Frontend: Nuxt 3
+- Database: SQLite
+
+## Requirements
+- Node.js v18.19.1
+- npm v9.2.0
+
+## Installation
+
+```bash
+npm install
+npm run develop
+
 ```
+
 npm run develop
 # or
 yarn develop
